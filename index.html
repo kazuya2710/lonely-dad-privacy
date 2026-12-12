@@ -27,7 +27,7 @@ a{color:var(--acc)}
 <body>
 <main>
 <nav aria-label="Language">
-<a href="#ko" data-l="ko">한국어</a><a href="#en" data-l="en">English</a><a href="#ja" data-l="ja">日本語</a><a href="#zh" data-l="zh">中文</a>
+<a href="#ko" data-l="ko">한국어</a><a href="#en" data-l="en">English</a><a href="#ja" data-l="ja">日本語</a><a href="#zh" data-l="zh">中文(繁體)</a>
 </nav>
 
 <section id="ko" lang="ko">
@@ -93,25 +93,25 @@ a{color:var(--acc)}
 <p>ご質問はメールでどうぞ：<a href="mailto:yeol0805@gmail.com">yeol0805@gmail.com</a></p>
 </section>
 
-<section id="zh" lang="zh-Hans" hidden>
-<h1>爸爸好孤单 隐私政策</h1>
+<section id="zh" lang="zh-Hant" hidden>
+<h1>爸爸好孤單 隱私政策</h1>
 <p class="date">生效日期：2026年12月13日</p>
-<p class="sum">本应用不收集任何个人信息，也不向任何地方发送数据。</p>
-<h2>1. 我们收集的信息</h2>
-<p>“爸爸好孤单”（以下简称“本应用”，包名 com.lonelydad.family）不收集任何个人信息，包括姓名、电子邮箱、电话号码、位置、照片、通讯录或设备标识符。</p>
-<h2>2. 网络与第三方服务</h2>
+<p class="sum">本應用不收集任何個人資訊，也不向任何地方傳送資料。</p>
+<h2>1. 我們收集的資訊</h2>
+<p>“爸爸好孤單”（以下簡稱“本應用”，包名 com.lonelydad.family）不收集任何個人資訊，包括姓名、電子郵箱、電話號碼、位置、照片、通訊錄或裝置識別符號。</p>
+<h2>2. 網路與第三方服務</h2>
 <ul>
-<li>本应用没有联网权限，不会向任何服务器或其他公司发送信息。</li>
-<li>本应用没有广告、数据分析工具、应用内购买或第三方登录。</li>
+<li>本應用沒有聯網許可權，不會向任何伺服器或其他公司傳送資訊。</li>
+<li>本應用沒有廣告、資料分析工具、應用內購買或第三方登入。</li>
 </ul>
-<h2>3. 仅保存在手机上的数据</h2>
-<p>为了让您继续游戏，本应用只在您的手机上保存以下内容：是否已通关所有章节、隐藏爸爸关卡的记录，以及您选择的语言。这些数据不会离开您的手机，卸载本应用或清除应用数据后即被删除。</p>
-<h2>4. 儿童</h2>
-<p>本应用是适合全家一起玩的游戏，不收集任何人（包括儿童）的个人信息。</p>
-<h2>5. 政策变更</h2>
-<p>如本政策有变更，我们会在本页面公布新内容及生效日期。</p>
-<h2>6. 联系我们</h2>
-<p>如有疑问，请发送邮件至：<a href="mailto:yeol0805@gmail.com">yeol0805@gmail.com</a></p>
+<h2>3. 僅儲存在手機上的資料</h2>
+<p>為了讓您繼續遊戲，本應用只在您的手機上儲存以下內容：是否已通關所有章節、隱藏爸爸關卡的記錄，以及您選擇的語言。這些資料不會離開您的手機，解除安裝本應用或清除應用資料後即被刪除。</p>
+<h2>4. 兒童</h2>
+<p>本應用是適合全家一起玩的遊戲，不收集任何人（包括兒童）的個人資訊。</p>
+<h2>5. 政策變更</h2>
+<p>如本政策有變更，我們會在本頁面公佈新內容及生效日期。</p>
+<h2>6. 聯絡我們</h2>
+<p>如有疑問，請傳送郵件至：<a href="mailto:yeol0805@gmail.com">yeol0805@gmail.com</a></p>
 </section>
 </main>
 <script>
@@ -122,7 +122,7 @@ const pick=()=>{
   if(!ids.includes(h)){const n=(navigator.language||'en').toLowerCase();h=n.startsWith('ko')?'ko':n.startsWith('ja')?'ja':n.startsWith('zh')?'zh':'en';}
   for(const i of ids){document.getElementById(i).hidden=i!==h;}
   for(const a of document.querySelectorAll('nav a')){if(a.dataset.l===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');}
-  document.documentElement.lang=h==='zh'?'zh-Hans':h;
+  document.documentElement.lang=h==='zh'?'zh-Hant':h;
 };
 addEventListener('hashchange',pick);pick();
 }
